@@ -1,0 +1,22 @@
+{
+  "name": "fleitman-builder",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Fleitman mouthguard builder in the Nike By You style (Next.js + React + Babylon.js).",
+  "scripts": {
+    "dev": "next dev -p 3100",
+    "build": "next build",
+    "start": "npx --yes serve@14.2.4 out -l 3100",
+    "logo": "node scripts/make-logos.mjs"
+  },
+  "dependencies": {
+    "@babylonjs/core": "9.37.1",
+    "earcut": "3.0.2",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "pngjs": "7.0.0"
+  }
+}
