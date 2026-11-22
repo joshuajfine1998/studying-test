@@ -1,6 +1,6 @@
 # Fleitman Mouthguard builder (Nike By You style)
 
-A rebuild of the Fleitman configurator (`../index.html`) on the same stack as Nike By You:
+A rebuild of the Fleitman configurator (the black site, in the `fleitman-site-black` repo) on the same stack as Nike By You:
 **Next.js + React** for the site and **Babylon.js** for the 3D model. Steps, wording (Hebrew and
 English), colours, patterns, fonts, logo library, design codes and the WhatsApp order are carried
 over from the original. The look follows the Nike builder: grey studio stage, white tray with
